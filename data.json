@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 04:05:34",
+  "updated_at": "2026-12-01 11:40:29",
   "indicators": {
     "cpi": {
       "period": "2026.09",
@@ -54,21 +54,21 @@
       ]
     },
     "export": {
-      "period": "2026.11",
-      "value": 700.0,
-      "yoy": 0.0,
-      "balance": 505.5,
+      "period": "2026.12",
+      "value": 1216.0,
+      "yoy": 100.2,
+      "balance": 486.1,
       "is_flash": true,
       "source": "산업통상자원부 (당일 보도자료 속보)",
-      "source_url": "https://www.motie.go.kr/kor/article/ATCL3f49a5a8c/172408/view?mno=&pageIndex=1",
+      "source_url": "https://www.motie.go.kr/kor/article/ATCL3f49a5a8c/172476/view?mno=&pageIndex=1",
       "details": [
         {
           "name": "월간 무역수지",
-          "val": "+505.5억 달러"
+          "val": "+486.1억 달러"
         },
         {
           "name": "수출 증가율(YoY)",
-          "val": "+0.0%"
+          "val": "+100.2%"
         },
         {
           "name": "발표 구분",
